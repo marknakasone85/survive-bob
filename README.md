@@ -4,6 +4,10 @@
 
 Free in your browser, on computers, phones and tablets. Nothing to install. Plug in a game controller if you like. On a phone, use **Add to Home Screen** and it opens full screen, like an app.
 
+### [⬇ Download to play offline](https://github.com/marknakasone85/survive-bob/releases/latest/download/SurviveBob.zip)
+
+For Mac, Windows and Linux (a small zip, under 200 KB). Unzip it and double-click **Play Survive Bob.html**. It opens in your web browser and plays without the internet. Nothing to install.
+
 [![Survive Bob in Tokyo: Rusty fires at Bob, who yells "It's rainin' junk!" Click to play.](assets/screenshot.png)](https://marknakasone85.github.io/survive-bob/)
 
 A run-and-gun browser game. Pick a hero and chase Bob, a fat, sloppy villain who makes weird noises, across 20 levels: 10 across America, then the world (Tokyo, Giza, Petra, the Amazon, the Outback, Antarctica, Everest, the Colosseum, Area 51), ending in Washington, D.C. There's also an endless Waves mode.
@@ -41,6 +45,8 @@ python3 -m http.server 8765
 
 Then open http://localhost:8765.
 
+To build the offline download, run `python3 tools/make_download.py`. It packs the whole game into one page and writes `dist/SurviveBob.zip`.
+
 ## Controls
 
 | Action | Keyboard | Mouse / touch | Game controller |
@@ -72,6 +78,7 @@ Crates, barrels, cars and rocks are cover, and it works both ways. It stops your
 - `js/bob.js`: Bob the boss and his death scene
 - `js/enemies*.js`, `js/player.js`, `js/heroes.js`, `js/waves.js`: enemies, heroes, guns and Waves mode
 - `js/audio.js`, `js/music.js`: sound effects and the music, all made in code
+- `tools/make_download.py`: builds the offline download, one page with everything built in
 
 ## Notices
 

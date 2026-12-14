@@ -2,3 +2,6 @@
 *.swp
 # Original concept picture: kept on this computer only, not published.
 Gemini_Generated_Image_*.jpeg
+
+# Offline download, built by tools/make_download.py
+dist/
